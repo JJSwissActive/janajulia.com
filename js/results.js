@@ -39,13 +39,33 @@ window.RESULTS_TEXT = `
 12.09.2026 | Mille Gruyère Schweizer Final | Muttenz | Bahn | 1'000 m | W10 | 1 | https://www.mille-gruyere.ch/fuer-teilnehmer/ergebnisse/live-resultate/
 26.09.2026 | Meeting Jeunesse | Sierre | Bahn | 1'000 m | U12 | 1 | https://www.swiss-athletics.ch/wettkaempfe/resultate/bestenliste/bestenliste-wettkampf/?&mobile=false&blyear=2026&evt=a21aa-9y4ifn-msnafjt7-1-mspneg4f-89am&blcat=5c4o3k5m-d686mo-j986g2ie-1-j986g45m-bh&disci=5c4o3k5m-d686mo-j986g2ie-1-j986gc86-1oz&top=30
 
-29.11.2026 | Wisacher Cross Regensdorf | Regensdorf | Cross | 2'000 m | U12 | 1 | https://slv.laportal.net/Competitions/CurrentList/1087557/21142
+29.11.2026 | Wisacher Cross Regensdorf | Regensdorf | Cross | 2'100 m | U12 | 1 | https://slv.laportal.net/Competitions/CurrentList/1087557/21142
 21.11.2026 | Basler Stadtlauf | Basel | Strasse | 1'000 m | U12 | 1 | https://datasport.com/de/anlass/basler-stadtlauf-2026/ranking/list/u12-schuelerinnen
 07.11.2026 | Langenthaler Stadtlauf | Langenthal | Strasse | 1'250 m | U12 | 1 | https://datasport.com/de/anlass/langenthaler-stadtlauf-2026/ranking/list/1-25-km-kids-maedchen
 25.10.2026 | Swiss Minimarathon Alpnach | Alpnach | Strasse | 2'195 m | U12 | 1 | https://trackmaxx.ch/results/?race=scm26&c=13d336a7-b945-41a9-8c4f-62e8de35de4a
 
-# Angemeldet (noch ohne Rang) – erscheinen automatisch unter «Next Races»
-13.12.2026 | Zürcher Silvesterlauf | Zürich | Strasse | 1'600 m | U12
+# ===== Saison 2027 – angemeldet (noch ohne Rang) =====
+# Die nächsten 3 Rennen erscheinen automatisch unter «Next Races».
+# Nach dem Rennen einfach Rang und Link ergänzen → das Rennen wandert in die Resultate.
+16.01.2027 | Swiss Athletics Cross Cup Solothurn | Welschenrohr | Cross | 1'000 m | U12
+23.01.2027 | STB Cross Bern | Bern | Cross | 1'500 m | U12
+20.02.2027 | Adrian Lehmann Cross | Langenthal | Cross | 1'200 m | U12
+27.02.2027 | Lozärner Cross | Luzern | Cross | 1'000 m | U12
+06.03.2027 | Championnats Suisses de Cross | Lausanne | Cross | 2'000 m | U12
+20.03.2027 | Kerzerslauf | Kerzers | Strasse | 1'600 m | U12
+11.04.2027 | Wiedlisbacher Frühlingslauf | Wiedlisbach | Strasse | 1'050 m | U12
+24.04.2027 | Stadtlauf Luzern | Luzern | Strasse | 1'480 m | U12
+15.05.2027 | Grand-Prix von Bern | Bern | Strasse | 1'600 m | U12
+16.05.2027 | Regio League National Event Monthey | Monthey VS | Triathlon | Triathlon | U12
+06.06.2027 | Regio League Triathlon Tenero | Tenero TI | Triathlon | Triathlon | U12
+26.06.2027 | Regio League Aquathlon Basel | Basel | Triathlon | Aquathlon | U12
+14.08.2027 | Regio League Triathlon Balsthal | Balsthal | Triathlon | Triathlon | U12
+28.08.2027 | Burgdorfer Stadtlauf | Burgdorf | Strasse | 1'480 m | U12
+04.09.2027 | Swiss Final Mille Gruyère | Regensdorf | Bahn | 1'000 m | W11
+18.09.2027 | Swiss Final Triathlon | Sursee | Triathlon | Triathlon | U12
+06.11.2027 | Langenthaler Stadtlauf | Langenthal | Strasse | 1'250 m | U12
+20.11.2027 | Basler Stadtlauf | Basel | Strasse | 1'000 m | U12
+12.12.2027 | Zürcher Silvesterlauf | Zürich | Strasse | 1'400 m | U12
 
 # ===== Saison 2025 (Kategorie U10) =====
 22.05.2025 | Pho3nix Kids Triathlon by Nicola Spirig | Sursee | Triathlon | Triathlon | U10 | 1 | https://trackmaxx.ch/events/kidstri/results/?race=NS25-SUR&list=cert&racenumber=82

@@ -132,7 +132,7 @@
   var list = document.getElementById("next-races");
   if (list) {
     if (!upcoming.length) { document.getElementById("next-races-box").hidden = true; }
-    list.innerHTML = upcoming.slice(0, 4).map(function (r) {
+    list.innerHTML = upcoming.slice(0, 3).map(function (r) {
       var d = parse(r.date);
       return '<li><span class="race-date">' + d.getDate() + "<small>" + MONTHS[d.getMonth()] + "</small></span>" +
              '<span class="race-info"><strong>' + esc(r.name) + "</strong><span>" + esc(r.place) + " · " + esc(r.distance) + " · " + esc(r.category) + "</span></span></li>";
